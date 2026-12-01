@@ -30,7 +30,7 @@ Biomedical engineer working on **AI for medical imaging** and **clinically meani
 ## 🔬 Research
 
 ### 🧠 [CMRO₂ Synthesis](https://github.com/uromi06/CMRO2-Project-Public) · Cerebral oxygen metabolism from quantitative MRI
-**Presented at CONFERENCE_NAME, Erlangen · Submitted to ISMRM 2027**
+**Presented at Baiosphere 2026, Erlangen · Submitted to ISMRM 2027**
 - 3D U-Net conditional GAN that synthesises CMRO₂ maps from multimodal quantitative MRI (CBV, CBF, T2, T2*).
 - High agreement with reference maps: **SSIM ~0.92**, **Pearson r ~0.95**, MSE ~0.0007.
 - Showed that the vascular modalities (CBV and CBF) are essential for reliable CMRO₂ estimation.
